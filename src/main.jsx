@@ -109,7 +109,10 @@ function App() {
         <div className="hero-visual">
           <div className="portrait-orbit orbit-a"/><div className="portrait-orbit orbit-b"/>
           <div className="portrait-frame">
-            <img src="/assets/yaswanth.webp" alt="Balineni Yaswanth" />
+            <img
+                src={`${import.meta.env.BASE_URL}assets/yaswanth.webp`}
+                alt="Yaswanth"
+            />
             <div className="portrait-label"><span className="label-dot"/> DEVELOPER · BUILDER · LEARNER</div>
           </div>
           <div className="float-card float-card-top"><span className="float-icon"><Code2 size={17}/></span><div><b>Full Stack</b><small>Web Development</small></div></div>
@@ -220,7 +223,18 @@ function App() {
         <div className="section-wrap contact-inner">
           <div><span className="eyebrow">07 / CONTACT</span><h2>Have a good idea?<br/><span className="gradient-text">Let's build it.</span></h2><p className="muted">I'm open to entry-level software engineering and Python full-stack opportunities. Let's connect.</p></div>
           <div className="contact-card glass-card">
-            <a href="mailto:balineniyaswanth@gmail.com" className="contact-row"><span className="contact-icon"><Mail size={18}/></span><span><small>EMAIL ME</small><b>balineniyaswanth@gmail.com</b></span><ArrowUpRight size={18}/></a>
+            <a
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=balineniyaswanth@gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="contact-row">
+              <span className="contact-icon"><Mail size={18}/></span>
+              <span>
+              <small>EMAIL ME</small>
+              <b>balineniyaswanth@gmail.com</b>
+              </span>
+              <ArrowUpRight size={18}/>
+            </a>
             <a href="tel:+919063375775" className="contact-row"><span className="contact-icon"><Phone size={18}/></span><span><small>CALL ME</small><b>+91 90633 75775</b></span><ArrowUpRight size={18}/></a>
             <div className="contact-row"><span className="contact-icon"><MapPin size={18}/></span><span><small>BASED IN</small><b>Hyderabad, India</b></span></div>
             <div className="contact-socials"><a href={links.github} target="_blank" rel="noreferrer" aria-label="GitHub"><Github/></a><a href={links.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin/></a><a href="mailto:balineniyaswanth@gmail.com" aria-label="Email"><Mail/></a></div>
